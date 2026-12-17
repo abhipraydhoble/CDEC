@@ -95,10 +95,12 @@ Create an index.html file with this content:
 # Use Amazon Linux as base image
 FROM amazonlinux
 # Install httpd package
-RUN yum update -y 
+RUN yum update -y
 RUN yum install -y httpd
 # Copy custom index.html
 COPY index.html /var/www/html/index.html
+# assign file permissions
+RUN  chmod 777 /var/www/html/index.html
 # Expose port 80
 EXPOSE 80
 # Run httpd in foreground
