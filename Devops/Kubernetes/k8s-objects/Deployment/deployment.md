@@ -10,6 +10,10 @@ It:
 * **Scales up/down** easily
 * Updates the app **without downtime** (rolling updates)
 
+````
+vim super.yaml
+````
+
 
 ```yaml
 apiVersion: apps/v1
