@@ -52,6 +52,10 @@ spec:
  ```
 
 #### Commands:
+
+````
+kubectl apply -f super.yaml
+````
 ````
 kubectl get deploy
 ````
